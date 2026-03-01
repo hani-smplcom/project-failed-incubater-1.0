@@ -1,0 +1,27 @@
+# Environment
+.env
+.venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+dist/
+.DS_Store
+
+# Infrastructure Data
+postgres_data/
+n8n_data/
+homarr/data/
+
+# OS/Editor
+.vscode/
+.idea/
+*.log
+
+# Large Binaries / Caches
+vector_store.json
+*.zip
+*.bin
+*.dll
+*.pak

@@ -1,0 +1,26 @@
+Chess Game Setup Instructions:
+
+1. Install Python:
+   - Go to https://www.python.org/downloads/
+   - Click "Download Python 3.11.x" (latest stable version)
+   - IMPORTANT: During installation, CHECK "Add Python to PATH"
+   - Complete the installation
+
+2. Verify Installation:
+   - Open Command Prompt
+   - Type: python --version
+   - Should show Python version number
+
+3. Run the Game:
+   - Open Command Prompt
+   - Navigate to the game folder: cd "D:\Antigravity\Jarvis\Memory\chess_game"
+   - Run: python main.py
+
+Game Controls:
+- Click on a piece to select it
+- Valid moves will be highlighted in green
+- Click on a highlighted square to move
+- The game alternates between white and black players
+- Status bar shows current player's turn
+
+Note: If you see unicode symbols not displaying properly, you may need to use a different terminal or font that supports chess piece symbols.

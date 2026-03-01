@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+google-generativeai
+colorama
+requests
+playwright
+python-pptx
+pandas
+openpyxl
+beautifulsoup4
+duckduckgo-search
+python-dotenv
+openai
